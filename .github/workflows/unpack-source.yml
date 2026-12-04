@@ -4,7 +4,6 @@ on:
   push:
     branches: [main]
     paths:
-      - "RAWBEAT-Android-0.6.7-SOURCE.zip"
       - ".github/workflows/unpack-source.yml"
 
 permissions:
@@ -40,17 +39,12 @@ jobs:
           fi
 
           rsync -a --exclude='*.md' "$source_dir/" ./
-
           mkdir -p docs/source-history
           cp "$source_dir/README.md" docs/source-history/README-source-original.md
           find "$source_dir" -maxdepth 1 -type f -name '*.md' ! -name 'README.md' -exec cp {} docs/source-history/ \;
 
+          git rm .github/workflows/unpack-source.yml
           git add -A
-          if git diff --cached --quiet; then
-            echo "No source files needed to be added."
-            exit 0
-          fi
-
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: publish RAWBEAT 0.6.7 source tree"
