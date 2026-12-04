@@ -1,58 +1,77 @@
-# RAWBEAT
+# RAWBEAT — Player de música para Android
 
 <p align="center">
   <img src="assets/rawbeat-cover.svg" alt="RAWBEAT — Your music. Your frequency." width="100%">
 </p>
 
-<p align="center"><strong>YOUR MUSIC. YOUR FREQUENCY.</strong><br>Reprodutor musical local para Android.</p>
+<p align="center">
+  <strong>SUA MÚSICA. SEU RITMO. SEU CONTROLE.</strong><br>
+  Um player Android para quem quer organizar e ouvir a própria biblioteca musical.
+</p>
 
 <p align="center">
   <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-0.6.7-B9F544?style=flat">
   <img alt="Android" src="https://img.shields.io/badge/Android-API%2026%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Status" src="https://img.shields.io/badge/status-publicado-success">
+  <img alt="Release" src="https://img.shields.io/badge/release-publicada-success">
 </p>
 
-O **RAWBEAT** é um aplicativo Android de reprodução e organização de músicas locais. Desenvolvido em Kotlin, Jetpack Compose e AndroidX Media3, mantém a biblioteca musical e os dados de organização no próprio dispositivo.
+**Conheça o RAWBEAT:** um reprodutor musical local para Android, desenvolvido em Kotlin, Jetpack Compose e AndroidX Media3. Biblioteca, playlists, reprodução e preferências foram pensadas para manter a experiência musical no próprio dispositivo.
 
-Esta é a página pública da versão **0.6.7**. O desenvolvimento continua.
-
-## Download
+**Sem precisar enviar sua biblioteca musical para um serviço de nuvem. Sem duplicar seus arquivos de áudio no backup.** O RAWBEAT coloca o foco na sua coleção local e no controle da reprodução.
 
 <p align="center">
   <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.7/RAWBEAT.apk">
-    <img src="https://img.shields.io/badge/BAIXAR-RAWBEAT%200.6.7-B9F544?style=for-the-badge&logo=android&logoColor=10120D" alt="Baixar RAWBEAT 0.6.7">
+    <img src="https://img.shields.io/badge/BAIXAR%20AGORA-RAWBEAT%200.6.7-B9F544?style=for-the-badge&logo=android&logoColor=10120D" alt="Baixar RAWBEAT 0.6.7">
+  </a>
+  <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT">
+    <img src="https://img.shields.io/badge/VER%20NO-GITHUB-20232A?style=for-the-badge&logo=github&logoColor=white" alt="Ver RAWBEAT no GitHub">
   </a>
 </p>
 
-- **[Baixar o APK diretamente](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.7/RAWBEAT.apk)**
-- **[Abrir a publicação da versão 0.6.7](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.7)**
-- **[Baixar o pacote completo do código-fonte](RAWBEAT-Android-0.6.7-SOURCE.zip)**
+## Veja o RAWBEAT em ação
 
-> **Atenção:** a release v0.6.7 está publicada no GitHub. O APK distribuído nesta versão é um build de depuração (debug), não um pacote de lançamento assinado e preparado para a Play Store. O Android pode solicitar autorização para instalar aplicativos obtidos fora da loja.
+As imagens abaixo são **capturas reais do aplicativo** no Android: início, player, playlists e configurações.
 
-## Identidade visual
+<p align="center">
+  <img src="assets/screenshots/overview.webp" alt="Galeria real do RAWBEAT: tela inicial, player musical, playlists e configurações" width="100%">
+</p>
 
-A capa acima e o [ícone vetorial](assets/rawbeat-app-icon.svg) usam a identidade visual presente nos recursos Android do próprio RAWBEAT. Eles não são capturas de tela da interface.
+[Ver a galeria e as descrições das telas](docs/SCREENSHOTS.md).
 
-O pacote de código-fonte recebido não inclui screenshots reais do aplicativo em execução. Para manter a documentação fiel, nenhuma tela ilustrativa foi apresentada como se fosse uma captura real.
+## Por que conhecer o RAWBEAT?
+
+- **Sua biblioteca local em primeiro lugar:** encontre músicas, álbuns, artistas, pastas e playlists no dispositivo.
+- **Playlists com identidade própria:** organize coleções, reordene faixas e personalize capas.
+- **Player completo:** fila de reprodução, mini player, controles em segundo plano e integração MediaSession.
+- **Som sob seu controle:** equalizador, visualizador FFT, temporizador, velocidade, repetição e reprodução aleatória.
+- **Backup leve e inteligente:** guarde playlists, metadados, favoritos, histórico e capas sem copiar novamente seus arquivos MP3, FLAC ou WAV.
+- **Projeto Android de verdade:** conheça uma base em Kotlin com Jetpack Compose, Room, DataStore e Media3.
+
+## O diferencial: backup leve, sem duplicar músicas
+
+O backup do RAWBEAT foi pensado para preservar a organização da sua biblioteca sem criar outra cópia de todos os áudios.
+
+Ele salva metadados, referências aos arquivos originais, playlists, ordem das faixas, favoritos, histórico e capas personalizadas. Os arquivos de música não são incluídos no ZIP.
+
+Isso significa que o backup ocupa menos espaço. Depois da restauração, os arquivos de áudio originais precisam continuar disponíveis no aparelho; caso tenham sido movidos ou apagados, será necessário localizá-los novamente.
 
 ## Funcionalidades da versão 0.6.7
 
-- **Biblioteca local:** indexação de áudio pelo MediaStore e importação de arquivos pelo seletor de documentos do Android.
-- **Organização musical:** músicas, artistas, álbuns, pastas, favoritas, histórico e playlists.
-- **Playlists personalizadas:** criar, renomear, duplicar, excluir, reordenar faixas e escolher uma capa da galeria. Sem capa personalizada, o app pode usar a arte do álbum da primeira faixa.
-- **Reprodução:** fila editável, player completo, mini player e controles de reprodução do Android.
-- **Segundo plano e widgets:** reprodução por Media3 MediaSession e widgets de tela inicial em diferentes formatos.
-- **Busca e RAWBEAT AI:** pesquisa local por metadados e seleção de faixas por título, artista, álbum e gênero. A RAWBEAT AI desta versão trabalha com metadados; não é um serviço de IA generativa.
-- **Controles de áudio:** aleatório, repetição, velocidade, temporizador, equalizador e visualizador FFT, conforme os recursos disponíveis no dispositivo.
-- **Backup leve:** exporta e restaura metadados, referências das músicas, playlists, ordem, favoritos, histórico e capas personalizadas, sem copiar os arquivos de áudio.
+| Recurso | O que oferece |
+|---|---|
+| Biblioteca musical | Indexação local via MediaStore e importação de arquivos |
+| Playlists | Criação, edição, duplicação, exclusão, reordenação e capas |
+| Reprodução | Player completo, mini player, fila e controles do sistema |
+| Segundo plano | Serviço Media3 e MediaSession |
+| Equalizador | Controles de áudio disponíveis no dispositivo |
+| Visualizador FFT | Visualização em tempo real do sinal de áudio |
+| Timer | Temporizador de reprodução |
+| Widgets | Controles na tela inicial do Android |
+| RAWBEAT AI | Seleção local de faixas por metadados musicais |
+| Backup e restauração | Backup leve da organização, sem copiar os áudios |
 
-### Como funciona o backup leve
-
-O backup foi pensado para não duplicar a biblioteca de áudio. O ZIP contém dados de organização e referências aos arquivos originais, não os MP3, FLAC, WAV ou outros arquivos musicais.
-
-Depois da restauração, os arquivos de áudio originais ainda precisam estar disponíveis no aparelho. Se uma faixa não for localizada, sua referência pode permanecer na playlist, mas ela só poderá ser reproduzida quando o arquivo voltar a estar acessível.
+A RAWBEAT AI desta versão trabalha com metadados locais; não é um serviço de IA generativa.
 
 ## Tecnologias
 
@@ -62,108 +81,93 @@ Depois da restauração, os arquivos de áudio originais ainda precisam estar di
 | Interface | Jetpack Compose e Material 3 |
 | Reprodução | AndroidX Media3 / ExoPlayer |
 | Sessão e controles | MediaSessionService |
-| Persistência local | Room |
+| Banco local | Room |
 | Preferências | DataStore Preferences |
 | Processamento de banco | KSP |
 | Build Android | Gradle e Android Gradle Plugin |
 
-Versões de build declaradas: Android Gradle Plugin **9.0.1**, Kotlin Compose plugin **2.2.10**, KSP **2.2.10-2.0.2**, Gradle **9.1.0**, JDK **17** e Android SDK Platform **36**.
+Versões declaradas na base 0.6.7: Android Gradle Plugin **9.0.1**, Kotlin Compose plugin **2.2.10**, KSP **2.2.10-2.0.2**, Gradle **9.1.0**, JDK **17** e Android SDK Platform **36**.
 
-## Arquitetura
+## Para desenvolvedores Android
 
-O projeto separa interface, estado, dados locais e reprodução:
+Quer conhecer um projeto real de **Android music player**? Explore como o RAWBEAT organiza a interface, os dados locais e a reprodução:
 
-- **ui/RawbeatApp.kt:** interface e navegação em Jetpack Compose.
-- **AppViewModel.kt:** estado da aplicação e ações consumidas pela interface.
-- **data/:** entidades Room, DAO, banco, repositório musical, preferências e backup.
-- **player/PlaybackService.kt:** serviço de reprodução e integração Media3/MediaSession.
-- **widget/:** providers e layouts dos widgets Android.
-- **ai/AiPlaylistMatcher.kt:** correspondência local de músicas com base em metadados.
+- [Arquitetura do projeto](docs/ARCHITECTURE.md)
+- [Histórico de versões](CHANGELOG.md)
+- [Relatório da auditoria 0.6.7](docs/AUDIT-0.6.7.md)
+- [Como contribuir](CONTRIBUTING.md)
+- [Política de segurança](SECURITY.md)
 
-Veja [a documentação de arquitetura](docs/ARCHITECTURE.md).
+### Código-fonte
 
-## Compilar a partir do código-fonte
+O pacote completo do código-fonte da versão 0.6.7 está disponível para download:
 
-O código-fonte da versão 0.6.7 está disponível no arquivo ZIP deste repositório.
+[Baixar RAWBEAT-Android-0.6.7-SOURCE.zip](RAWBEAT-Android-0.6.7-SOURCE.zip)
 
-### Requisitos
+O arquivo ZIP é a distribuição do código-fonte recebida para a versão 0.6.7. Ele não inclui o diretório Git nem o Gradle Wrapper.
 
-- JDK 17.
-- Gradle 9.1.0.
-- Android SDK Platform 36.
-- Android Build Tools 36.0.0.
-- Conexão com a internet na primeira compilação para baixar plugins e dependências.
+### Como compilar
 
-### Passos
+**Requisitos:** JDK 17, Gradle 9.1.0, Android SDK Platform 36 e Android Build Tools 36.0.0.
 
-1. Baixe e extraia [RAWBEAT-Android-0.6.7-SOURCE.zip](RAWBEAT-Android-0.6.7-SOURCE.zip).
-2. Entre na pasta extraída RAWBEAT-Android.
-3. Execute os testes unitários e monte o APK de depuração:
+1. Baixe e extraia o pacote-fonte.
+2. Entre na pasta `RAWBEAT-Android`.
+3. Execute:
 
-    gradle --no-daemon testDebugUnitTest assembleDebug
+```bash
+gradle --no-daemon testDebugUnitTest assembleDebug
+```
 
-O APK de depuração será gerado em:
+O APK de depuração será criado em `app/build/outputs/apk/debug/app-debug.apk`.
 
-    app/build/outputs/apk/debug/app-debug.apk
+## Download e instalação
 
-O ZIP não inclui Gradle Wrapper (gradlew). Por isso, o Gradle 9.1.0 precisa estar instalado no ambiente.
+- **Versão:** 0.6.7
+- **Pacote Android:** `com.rawbeat.app`
+- **versionCode:** 16
+- **Android mínimo:** 8.0 (API 26)
+- **targetSdk:** 36
 
-## Requisitos do aplicativo
+[**Baixar RAWBEAT.apk**](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.7/RAWBEAT.apk) · [Ver release 0.6.7](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.7)
 
-- Android 8.0 (API 26) ou superior, conforme minSdk = 26.
-- Acesso à biblioteca de áudio para indexar músicas locais.
-- Alguns efeitos e controles dependem do suporte oferecido pelo dispositivo Android.
+> **Importante:** o APK publicado é um build de depuração (*debug*). Ele pode ser instalado manualmente em dispositivos compatíveis, mas não é um pacote de produção preparado para publicação na Google Play.
 
-## Qualidade e validação
+### Verificação do APK
 
-A versão 0.6.7 inclui testes unitários e instrumentados no código-fonte. Na revisão deste pacote:
+SHA-256:
 
-- O ZIP foi validado e pôde ser extraído.
-- Os 19 arquivos XML foram analisados sem erros de sintaxe.
-- Foram identificados 28 arquivos Kotlin, 19 XML, 14 documentos Markdown, 3 arquivos Gradle Kotlin DSL, 2 imagens PNG e 2 arquivos de configuração/propriedades/workflow.
-- Não foi possível executar Gradle, compilar o APK ou executar testes Android neste ambiente, pois não havia Gradle nem Android SDK configurados.
-
-Consulte o [relatório da auditoria 0.6.7](docs/AUDIT-0.6.7.md).
-
-## Segurança e privacidade
-
-- A biblioteca é indexada localmente pelo MediaStore e por seletores de documentos do Android.
-- A documentação do projeto informa que não há login, serviço próprio ou upload automático da biblioteca musical.
-- O tráfego HTTP sem criptografia está desabilitado no Manifest (usesCleartextTraffic=false).
-- Não foram encontrados arquivos .env, keystores ou diretório .git no ZIP recebido.
-- A varredura estática inicial não encontrou padrões óbvios de chaves privadas ou atribuições de tokens/senhas. Isso não substitui auditoria especializada nem garante ausência de vulnerabilidades.
-
-Consulte [SECURITY.md](SECURITY.md) para comunicação responsável de problemas.
+```
+eb740bfe531a0296530fad3df8b5a3fab8f15fdb46bf860ba450c21447cb4062
+```
 
 ## Estado do projeto
 
-| Item | Estado |
-|---|---|
-| Versão | 0.6.7 |
-| Identificador do aplicativo | com.rawbeat.app |
-| versionCode | 16 |
-| minSdk / targetSdk | 26 / 36 |
-| Distribuição no GitHub | Publicada |
-| Desenvolvimento | Em andamento |
-| Licença de código | Ainda não definida |
+O RAWBEAT continua em desenvolvimento. A release **0.6.7** está publicada no GitHub. A compilação e os testes Gradle não foram executados durante a auditoria deste ambiente; consulte o [relatório completo](docs/AUDIT-0.6.7.md) para os resultados e limitações.
 
-**Licença:** ainda não foi incluído um arquivo LICENSE. A disponibilidade pública do repositório não concede, por si só, permissão para redistribuir, modificar ou utilizar o código fora dos direitos permitidos por lei. A licença deverá ser escolhida e adicionada pelo desenvolvedor.
+**Licença:** ainda não foi definida nem adicionada ao repositório. A disponibilidade pública do código não significa que ele tenha sido publicado sob uma licença open source.
 
-## Histórico de versões
+## Ajude o RAWBEAT a chegar a mais pessoas
 
-- **0.6.7:** correção da execução dos comandos dos widgets a partir do contexto global do aplicativo, com finalização segura da conexão MediaController.
-- **0.6.6:** introdução do backup leve da biblioteca, sem cópia dos arquivos de áudio.
-- **0.6.5:** melhorias de playlists, capas personalizadas, seleção por pastas e widgets independentes.
+Gostou da proposta?
 
-Veja [CHANGELOG.md](CHANGELOG.md) e os relatórios técnicos preservados no pacote de código-fonte.
+- **Experimente:** baixe a versão 0.6.7 e conheça o aplicativo.
+- **Acompanhe:** adicione o repositório aos favoritos do GitHub e veja as próximas atualizações.
+- **Compartilhe:** envie o projeto para quem procura um player de música local para Android.
+- **Sugira melhorias:** abra uma Issue com ideias, dúvidas ou problemas encontrados.
 
-## Créditos e contato
+Uma ⭐ no GitHub ajuda outras pessoas a descobrir o projeto e mostra que existe interesse em sua evolução.
+
+## Palavras-chave
+
+Android music player · offline music player · local music player · Kotlin Android app · Jetpack Compose · AndroidX Media3 · ExoPlayer · Room Database · music library · playlist manager · audio player · equalizer · music backup.
+
+## Créditos
 
 Desenvolvido por **Henrique Oliveira dos Santos**.
 
-- **WhatsApp:** [+55 83 8762-7361](https://wa.me/558387627361)
 - **GitHub:** [Henrique-Oliveira-dos-Santos](https://github.com/Henrique-Oliveira-dos-Santos)
+- **WhatsApp:** [+55 83 8762-7361](https://wa.me/558387627361)
 
 ---
 
-<p align="center"><strong>RAWBEAT — YOUR MUSIC. YOUR FREQUENCY.</strong><br>Projeto em desenvolvimento.</p>
+<p align="center"><strong>RAWBEAT — SUA MÚSICA. SEU RITMO. SEU CONTROLE.</strong><br>Um projeto independente em constante evolução.</p>
