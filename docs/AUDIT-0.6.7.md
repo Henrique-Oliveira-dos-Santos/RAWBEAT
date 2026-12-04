@@ -19,7 +19,7 @@ O arquivo RAWBEAT-Android-0.6.7-SOURCE.zip foi aberto e validado.
 
 O ZIP contém 105 entradas, incluindo diretórios, e 503.194 bytes descompactados. O teste de integridade do arquivo ZIP foi concluído sem erro.
 
-### Estrutura técnica identificada
+### Estrutura técnica identificada no pacote
 
 - app/src/main/java/com/rawbeat/app/ui: interface e tema Compose.
 - app/src/main/java/com/rawbeat/app/data: Room, repositório, preferências e backup.
@@ -28,6 +28,8 @@ O ZIP contém 105 entradas, incluindo diretórios, e 503.194 bytes descompactado
 - app/src/main/java/com/rawbeat/app/ai: correspondência local por metadados.
 - app/src/test e app/src/androidTest: testes unitários e instrumentados.
 - .github/workflows/android.yml: workflow de build/teste incluído no ZIP original.
+
+**Nota de distribuição:** nesta publicação, o código-fonte completo permanece disponível no arquivo ZIP preservado na raiz do repositório; não foi extraído para diretórios de código na raiz do GitHub.
 
 ## 2. Configuração da versão
 
@@ -60,7 +62,7 @@ O ZIP não inclui Gradle Wrapper. O workflow original configura Gradle 9.1.0 e e
 
 O SHA-256 calculado no APK anexado corresponde ao digest do ativo RAWBEAT.apk publicado na release GitHub v0.6.7.
 
-A release do GitHub está publicada como **pré-lançamento**. A análise anterior dos metadados do APK identificou um build de depuração (debug); ele não deve ser descrito como pacote de produção assinado para a Play Store.
+A release está publicada no GitHub como lançamento normal (draft=false e prerelease=false). A análise anterior dos metadados do APK identificou um build de depuração (debug); ele não deve ser descrito como pacote de produção assinado e preparado para a Play Store.
 
 ## 4. Segurança
 
@@ -119,7 +121,7 @@ O ZIP contém os vetores e PNGs da identidade visual do aplicativo, mas não con
 | Alto | Nenhuma vulnerabilidade alta confirmada nesta revisão limitada. |
 | Médio | Não foi possível concluir uma auditoria dinâmica ou engenharia reversa aprofundada do APK. |
 | Baixo | Revisar a configuração de backup Android (allowBackup=true) antes de uma versão de produção. |
-| Informativo | Sem .git no ZIP; sem Gradle Wrapper; licença ainda não definida; APK distribuído como pré-lançamento/debug; sem screenshots reais no material recebido. |
+| Informativo | Sem .git no ZIP; sem Gradle Wrapper; licença ainda não definida; APK debug; código-fonte distribuído em ZIP; sem screenshots reais no material recebido. |
 
 ## 9. Conclusão
 
