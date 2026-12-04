@@ -18,6 +18,8 @@
 
 **Conheça o RAWBEAT:** um reprodutor musical local para Android, desenvolvido em Kotlin, Jetpack Compose e AndroidX Media3. Biblioteca, playlists, reprodução e preferências foram pensadas para manter a experiência musical no próprio dispositivo.
 
+> **Quer instalar agora?** [Toque aqui para baixar o APK diretamente (21,8 MB)](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/latest/download/RAWBEAT.apk). Não precisa procurar o arquivo na página de Releases.
+
 **Sem precisar enviar sua biblioteca musical para um serviço de nuvem. Sem duplicar seus arquivos de áudio no backup.** O RAWBEAT coloca o foco na sua coleção local e no controle da reprodução.
 
 <p align="center">
