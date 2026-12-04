@@ -21,7 +21,7 @@
 **Sem precisar enviar sua biblioteca musical para um serviço de nuvem. Sem duplicar seus arquivos de áudio no backup.** O RAWBEAT coloca o foco na sua coleção local e no controle da reprodução.
 
 <p align="center">
-  <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.7/RAWBEAT.apk">
+  <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/latest/download/RAWBEAT.apk">
     <img src="https://img.shields.io/badge/BAIXAR%20AGORA-RAWBEAT%200.6.7-B9F544?style=for-the-badge&logo=android&logoColor=10120D" alt="Baixar RAWBEAT 0.6.7">
   </a>
   <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT">
@@ -122,13 +122,21 @@ O APK de depuração será criado em `app/build/outputs/apk/debug/app-debug.apk`
 
 ## Download e instalação
 
+<p align="center">
+  <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/latest/download/RAWBEAT.apk">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20DIRETO-APK%20ANDROID%20%7C%2021%2C8%20MB-B9F544?style=for-the-badge&logo=android&logoColor=10120D" alt="Baixar APK do RAWBEAT">
+  </a>
+</p>
+
+**Para instalar no Android:** toque no botão acima, aguarde o download do arquivo `RAWBEAT.apk`, abra o arquivo baixado e autorize a instalação pelo navegador/gerenciador de arquivos se o Android solicitar. O link usa a release mais recente, então continuará válido quando uma nova versão for publicada com o mesmo nome de arquivo.
+
 - **Versão:** 0.6.7
 - **Pacote Android:** `com.rawbeat.app`
 - **versionCode:** 16
 - **Android mínimo:** 8.0 (API 26)
 - **targetSdk:** 36
 
-[**Baixar RAWBEAT.apk**](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.7/RAWBEAT.apk) · [Ver release 0.6.7](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.7)
+[**Baixar RAWBEAT.apk**](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/latest/download/RAWBEAT.apk) · [Ver release 0.6.7](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.7)
 
 > **Importante:** o APK publicado é um build de depuração (*debug*). Ele pode ser instalado manualmente em dispositivos compatíveis, mas não é um pacote de produção preparado para publicação na Google Play.
 
