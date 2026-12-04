@@ -10,7 +10,7 @@
   <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-0.6.7-B9F544?style=flat">
   <img alt="Android" src="https://img.shields.io/badge/Android-API%2026%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Status" src="https://img.shields.io/badge/status-pr%C3%A9--lan%C3%A7amento-orange">
+  <img alt="Status" src="https://img.shields.io/badge/status-publicado-success">
 </p>
 
 O **RAWBEAT** é um aplicativo Android de reprodução e organização de músicas locais. Desenvolvido em Kotlin, Jetpack Compose e AndroidX Media3, mantém a biblioteca musical e os dados de organização no próprio dispositivo.
@@ -29,7 +29,7 @@ Esta é a página pública da versão **0.6.7**. O desenvolvimento continua.
 - **[Abrir a publicação da versão 0.6.7](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.7)**
 - **[Baixar o pacote completo do código-fonte](RAWBEAT-Android-0.6.7-SOURCE.zip)**
 
-> **Atenção:** a publicação atual está marcada como pré-lançamento no GitHub. O APK distribuído nesta versão é um build de depuração (debug), não um pacote de lançamento assinado e preparado para a Play Store. O Android pode solicitar autorização para instalar aplicativos obtidos fora da loja.
+> **Atenção:** a release v0.6.7 está publicada no GitHub. O APK distribuído nesta versão é um build de depuração (debug), não um pacote de lançamento assinado e preparado para a Play Store. O Android pode solicitar autorização para instalar aplicativos obtidos fora da loja.
 
 ## Identidade visual
 
@@ -120,7 +120,7 @@ A versão 0.6.7 inclui testes unitários e instrumentados no código-fonte. Na r
 
 - O ZIP foi validado e pôde ser extraído.
 - Os 19 arquivos XML foram analisados sem erros de sintaxe.
-- Foram identificados 28 arquivos Kotlin, 19 XML, 14 documentos Markdown, 3 arquivos Gradle Kotlin DSL, 2 imagens PNG e 2 arquivos de configuração/workflow.
+- Foram identificados 28 arquivos Kotlin, 19 XML, 14 documentos Markdown, 3 arquivos Gradle Kotlin DSL, 2 imagens PNG e 2 arquivos de configuração/propriedades/workflow.
 - Não foi possível executar Gradle, compilar o APK ou executar testes Android neste ambiente, pois não havia Gradle nem Android SDK configurados.
 
 Consulte o [relatório da auditoria 0.6.7](docs/AUDIT-0.6.7.md).
@@ -143,7 +143,7 @@ Consulte [SECURITY.md](SECURITY.md) para comunicação responsável de problemas
 | Identificador do aplicativo | com.rawbeat.app |
 | versionCode | 16 |
 | minSdk / targetSdk | 26 / 36 |
-| Distribuição no GitHub | Pré-lançamento |
+| Distribuição no GitHub | Publicada |
 | Desenvolvimento | Em andamento |
 | Licença de código | Ainda não definida |
 
