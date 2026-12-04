@@ -1,0 +1,57 @@
+name: Publish source tree from 0.6.7 archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "RAWBEAT-Android-0.6.7-SOURCE.zip"
+      - ".github/workflows/unpack-source.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  extract-source:
+    if: github.repository == 'Henrique-Oliveira-dos-Santos/RAWBEAT'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Extract the original source package
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ -f app/build.gradle.kts ]]; then
+            echo "The Android source tree is already present; nothing to do."
+            exit 0
+          fi
+
+          mkdir -p "$RUNNER_TEMP/rawbeat-source"
+          unzip -q "RAWBEAT-Android-0.6.7-SOURCE.zip" -d "$RUNNER_TEMP/rawbeat-source"
+          source_dir="$RUNNER_TEMP/rawbeat-source/RAWBEAT-Android"
+
+          if [[ ! -f "$source_dir/app/build.gradle.kts" ]]; then
+            echo "The expected Android project structure was not found."
+            exit 1
+          fi
+
+          rsync -a --exclude='*.md' "$source_dir/" ./
+
+          mkdir -p docs/source-history
+          cp "$source_dir/README.md" docs/source-history/README-source-original.md
+          find "$source_dir" -maxdepth 1 -type f -name '*.md' ! -name 'README.md' -exec cp {} docs/source-history/ \;
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No source files needed to be added."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: publish RAWBEAT 0.6.7 source tree"
+          git push
