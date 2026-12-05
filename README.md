@@ -36,7 +36,7 @@
 As imagens abaixo são **capturas reais do aplicativo** no Android: início, player, playlists e configurações.
 
 <p align="center">
-  <img src="assets/screenshots/overview.webp" alt="Galeria real do RAWBEAT: tela inicial, player musical, playlists e configurações" width="100%">
+  <img src="assets/screenshots/file_00000000dea8820e86b3c53a7d30a47a.webp" alt="Galeria real do RAWBEAT: tela inicial, player musical, playlists e configurações" width="100%">
 </p>
 
 [Ver a galeria e as descrições das telas](docs/SCREENSHOTS.md).
