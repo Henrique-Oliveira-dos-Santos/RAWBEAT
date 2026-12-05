@@ -3,7 +3,7 @@
 Esta página apresenta capturas reais do aplicativo em execução no Android. As telas foram fornecidas pelo desenvolvedor e não são mockups promocionais.
 
 <p align="center">
-  <img src="../assets/screenshots/overview.webp" alt="Quatro telas reais do RAWBEAT 0.6.7" width="100%">
+  <img src="../assets/screenshots/file_00000000dea8820e86b3c53a7d30a47a.webp" alt="Quatro telas reais do RAWBEAT 0.6.7" width="100%">
 </p>
 
 ## O que aparece nas capturas
