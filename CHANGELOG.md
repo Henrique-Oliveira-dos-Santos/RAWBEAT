@@ -8,7 +8,8 @@
 - A edição de playlists passou a ser ativada sob demanda; controles de edição ficam ocultos fora do modo “Editar playlist”.
 - Mantido o esquema Room e o formato de backup existentes, sem migração de banco.
 - Adicionado teste unitário para o Smart Shuffle.
-- Validação pendente: build Gradle completo e teste Bluetooth em aparelho físico.
+- O APK 0.6.8 foi publicado na release e testado em aparelho físico pelo desenvolvedor.
+- Validação pendente nesta revisão: build Gradle completo e teste específico dos controles com periférico Bluetooth real.
 
 
 As notas abaixo resumem alterações documentadas na base recebida. Não representam uma lista de recursos planejados.

@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/latest/download/RAWBEAT.apk">
-    <img src="https://img.shields.io/badge/BAIXAR%20AGORA-RAWBEAT%200.6.7-B9F544?style=for-the-badge&logo=android&logoColor=10120D" alt="Baixar RAWBEAT 0.6.7">
+    <img src="https://img.shields.io/badge/BAIXAR%20AGORA-RAWBEAT%200.6.8-B9F544?style=for-the-badge&logo=android&logoColor=10120D" alt="Baixar RAWBEAT 0.6.8">
   </a>
   <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT">
     <img src="https://img.shields.io/badge/VER%20NO-GITHUB-20232A?style=for-the-badge&logo=github&logoColor=white" alt="Ver RAWBEAT no GitHub">
@@ -83,7 +83,7 @@ A RAWBEAT AI desta versão trabalha com metadados locais; não é um serviço de
 - **Edição de playlists sob demanda:** controles de capa, renomear, adicionar, reordenar e remover ficam ocultos até entrar em “Editar playlist”.
 - **Compatibilidade de dados:** sem nova tabela ou coluna Room; o formato de backup existente é mantido.
 
-**Validação 0.6.8:** foi adicionado teste unitário para o Smart Shuffle e o smoke test isolado do algoritmo passou. A compilação Gradle e o teste Bluetooth em aparelho físico ainda precisam ser executados; não há APK 0.6.8 validado nesta atualização.
+**Validação 0.6.8:** o APK desta versão foi publicado na release e testado em aparelho físico pelo desenvolvedor. O pacote de código-fonte também está disponível. A compilação Gradle completa não foi executada nesta revisão independente; a validação específica dos controles Bluetooth com periférico real permanece documentada como pendente.
 
 ## Tecnologias
 
@@ -112,11 +112,11 @@ Quer conhecer um projeto real de **Android music player**? Explore como o RAWBEA
 
 ### Código-fonte
 
-O pacote de código-fonte 0.6.7 permanece preservado no repositório. A atualização 0.6.8 foi preparada como pacote separado; o APK publicado abaixo continua sendo o build 0.6.7 até que a compilação e os testes da 0.6.8 sejam concluídos.
+O pacote de código-fonte 0.6.7 permanece preservado como histórico. A versão atual é a 0.6.8; seu pacote-fonte e APK estão anexados à [release v0.6.8](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.8).
 
-[Baixar RAWBEAT-Android-0.6.7-SOURCE.zip](RAWBEAT-Android-0.6.7-SOURCE.zip)
+[Baixar RAWBEAT-Android-0.6.8-SOURCE.zip](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.8/RAWBEAT-Android-0.6.8-SOURCE.zip)
 
-O arquivo ZIP é a distribuição do código-fonte recebida para a versão 0.6.7. Ele não inclui o diretório Git nem o Gradle Wrapper.
+O pacote 0.6.8 é distribuído como ativo da release para manter o histórico e evitar confusão com o pacote 0.6.7 preservado na raiz. Ele não inclui o diretório Git nem o Gradle Wrapper.
 
 ### Como compilar
 
@@ -142,13 +142,13 @@ O APK de depuração será criado em `app/build/outputs/apk/debug/app-debug.apk`
 
 **Para instalar no Android:** toque no botão acima, aguarde o download do arquivo `RAWBEAT.apk`, abra o arquivo baixado e autorize a instalação pelo navegador/gerenciador de arquivos se o Android solicitar. O link usa a release mais recente, então continuará válido quando uma nova versão for publicada com o mesmo nome de arquivo.
 
-- **Versão:** 0.6.7
+- **Versão:** 0.6.8
 - **Pacote Android:** `com.rawbeat.app`
-- **versionCode:** 16
+- **versionCode:** 17
 - **Android mínimo:** 8.0 (API 26)
 - **targetSdk:** 36
 
-[**Baixar RAWBEAT.apk**](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/latest/download/RAWBEAT.apk) · [Ver release 0.6.7](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.7)
+[**Baixar RAWBEAT.apk**](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/latest/download/RAWBEAT.apk) · [Ver release 0.6.8](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.8)
 
 > **Importante:** o APK publicado é um build de depuração (*debug*). Ele pode ser instalado manualmente em dispositivos compatíveis, mas não é um pacote de produção preparado para publicação na Google Play.
 
@@ -157,12 +157,12 @@ O APK de depuração será criado em `app/build/outputs/apk/debug/app-debug.apk`
 SHA-256:
 
 ```
-eb740bfe531a0296530fad3df8b5a3fab8f15fdb46bf860ba450c21447cb4062
+aa1745d766882253f2db2d7f119b9169843088238150d3ccd5cc72fc48ff84c6
 ```
 
 ## Estado do projeto
 
-O RAWBEAT continua em desenvolvimento. A base de código evoluiu para **0.6.8**, mas a release instalável e o APK atualmente publicados continuam sendo **0.6.7**. A compilação Gradle da 0.6.8 e os testes Bluetooth em aparelho físico ainda estão pendentes. Consulte o [relatório de implementação 0.6.8](docs/RAWBEAT-0.6.8-IMPLEMENTATION-REPORT.md) e a [auditoria 0.6.7](docs/AUDIT-0.6.7.md).
+O RAWBEAT continua em desenvolvimento. A versão atual publicada é **0.6.8**. O APK e o pacote-fonte estão disponíveis na [release v0.6.8](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.8). O desenvolvedor informou ter instalado e testado o aplicativo em aparelho físico. A compilação Gradle independente e a validação específica com periférico Bluetooth não foram executadas nesta revisão. Consulte o [relatório de implementação 0.6.8](docs/RAWBEAT-0.6.8-IMPLEMENTATION-REPORT.md) e a [auditoria 0.6.7](docs/AUDIT-0.6.7.md).
 
 **Licença:** ainda não foi definida nem adicionada ao repositório. A disponibilidade pública do código não significa que ele tenha sido publicado sob uma licença open source.
 
@@ -170,7 +170,7 @@ O RAWBEAT continua em desenvolvimento. A base de código evoluiu para **0.6.8**,
 
 Gostou da proposta?
 
-- **Experimente:** baixe a versão 0.6.7 e conheça o aplicativo.
+- **Experimente:** baixe a versão 0.6.8 e conheça o aplicativo.
 - **Acompanhe:** adicione o repositório aos favoritos do GitHub e veja as próximas atualizações.
 - **Compartilhe:** envie o projeto para quem procura um player de música local para Android.
 - **Sugira melhorias:** abra uma Issue com ideias, dúvidas ou problemas encontrados.

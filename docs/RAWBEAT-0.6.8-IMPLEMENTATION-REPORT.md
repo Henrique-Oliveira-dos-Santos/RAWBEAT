@@ -32,4 +32,4 @@
 - O smoke test isolado compilado com `kotlinc` passou.
 - A compilação Gradle completa não foi executada: o pacote não inclui Gradle Wrapper e o ambiente não tinha Gradle instalado.
 - Bluetooth precisa de validação em aparelho físico e com dispositivo Bluetooth real.
-- Portanto, este relatório não declara APK 0.6.8 compilado ou validado.
+- Portanto, este relatório não declara que o APK foi compilado neste ambiente. O teste físico reportado pelo desenvolvedor não substitui a validação independente de build Gradle nem o teste específico com periférico Bluetooth.
