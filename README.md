@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-0.6.7-B9F544?style=flat">
+  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-0.6.8-B9F544?style=flat">
   <img alt="Android" src="https://img.shields.io/badge/Android-API%2026%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Release" src="https://img.shields.io/badge/release-publicada-success">
@@ -58,7 +58,7 @@ Ele salva metadados, referências aos arquivos originais, playlists, ordem das f
 
 Isso significa que o backup ocupa menos espaço. Depois da restauração, os arquivos de áudio originais precisam continuar disponíveis no aparelho; caso tenham sido movidos ou apagados, será necessário localizá-los novamente.
 
-## Funcionalidades da versão 0.6.7
+## Funcionalidades da versão 0.6.8
 
 | Recurso | O que oferece |
 |---|---|
@@ -74,6 +74,16 @@ Isso significa que o backup ocupa menos espaço. Depois da restauração, os arq
 | Backup e restauração | Backup leve da organização, sem copiar os áudios |
 
 A RAWBEAT AI desta versão trabalha com metadados locais; não é um serviço de IA generativa.
+
+### Novidades da versão 0.6.8
+
+- **Smart Shuffle:** embaralhamento inteligente local que distribui faixas menos, medianamente e mais ouvidas; tanto as categorias quanto as faixas são sorteadas, evitando começar sempre pela mesma faixa ou categoria.
+- **Histórico de reprodução mais fiel:** a contagem só é registrada após tempo efetivo de reprodução (metade da duração, limitada entre 3 e 30 segundos; faixas sem duração conhecida usam 30 segundos). Pausas não contam como tempo ouvido.
+- **Controles Bluetooth e MediaSession:** tratamento explícito de avançar, voltar, reproduzir, pausar e play/pause para botões de mídia.
+- **Edição de playlists sob demanda:** controles de capa, renomear, adicionar, reordenar e remover ficam ocultos até entrar em “Editar playlist”.
+- **Compatibilidade de dados:** sem nova tabela ou coluna Room; o formato de backup existente é mantido.
+
+**Validação 0.6.8:** foi adicionado teste unitário para o Smart Shuffle e o smoke test isolado do algoritmo passou. A compilação Gradle e o teste Bluetooth em aparelho físico ainda precisam ser executados; não há APK 0.6.8 validado nesta atualização.
 
 ## Tecnologias
 
@@ -102,7 +112,7 @@ Quer conhecer um projeto real de **Android music player**? Explore como o RAWBEA
 
 ### Código-fonte
 
-O pacote completo do código-fonte da versão 0.6.7 está disponível para download:
+O pacote de código-fonte 0.6.7 permanece preservado no repositório. A atualização 0.6.8 foi preparada como pacote separado; o APK publicado abaixo continua sendo o build 0.6.7 até que a compilação e os testes da 0.6.8 sejam concluídos.
 
 [Baixar RAWBEAT-Android-0.6.7-SOURCE.zip](RAWBEAT-Android-0.6.7-SOURCE.zip)
 
