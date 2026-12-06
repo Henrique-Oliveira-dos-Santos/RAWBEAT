@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## [0.6.8] — 2026-12-06
+
+- Adicionado Smart Shuffle local, equilibrando faixas de menor, média e maior frequência de reprodução com sorteio das categorias e das faixas a cada execução.
+- A contagem de reprodução agora exige tempo efetivo tocando; pausas não contam como tempo ouvido.
+- A MediaSession trata explicitamente comandos Bluetooth de próxima, anterior, play, pause e play/pause.
+- A edição de playlists passou a ser ativada sob demanda; controles de edição ficam ocultos fora do modo “Editar playlist”.
+- Mantido o esquema Room e o formato de backup existentes, sem migração de banco.
+- Adicionado teste unitário para o Smart Shuffle.
+- Validação pendente: build Gradle completo e teste Bluetooth em aparelho físico.
+
+
 As notas abaixo resumem alterações documentadas na base recebida. Não representam uma lista de recursos planejados.
 
 ## [0.6.7] — 2026-12-04
