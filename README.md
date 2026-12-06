@@ -98,7 +98,7 @@ A RAWBEAT AI desta versão trabalha com metadados locais; não é um serviço de
 | Processamento de banco | KSP |
 | Build Android | Gradle e Android Gradle Plugin |
 
-Versões declaradas na base 0.6.7: Android Gradle Plugin **9.0.1**, Kotlin Compose plugin **2.2.10**, KSP **2.2.10-2.0.2**, Gradle **9.1.0**, JDK **17** e Android SDK Platform **36**.
+Versões declaradas na base 0.6.8: Android Gradle Plugin **9.0.1**, Kotlin Compose plugin **2.2.10**, KSP **2.2.10-2.0.2**, Gradle **9.1.0**, JDK **17** e Android SDK Platform **36**.
 
 ## Para desenvolvedores Android
 
@@ -162,7 +162,7 @@ eb740bfe531a0296530fad3df8b5a3fab8f15fdb46bf860ba450c21447cb4062
 
 ## Estado do projeto
 
-O RAWBEAT continua em desenvolvimento. A release **0.6.7** está publicada no GitHub. A compilação e os testes Gradle não foram executados durante a auditoria deste ambiente; consulte o [relatório completo](docs/AUDIT-0.6.7.md) para os resultados e limitações.
+O RAWBEAT continua em desenvolvimento. A base de código evoluiu para **0.6.8**, mas a release instalável e o APK atualmente publicados continuam sendo **0.6.7**. A compilação Gradle da 0.6.8 e os testes Bluetooth em aparelho físico ainda estão pendentes. Consulte o [relatório de implementação 0.6.8](docs/RAWBEAT-0.6.8-IMPLEMENTATION-REPORT.md) e a [auditoria 0.6.7](docs/AUDIT-0.6.7.md).
 
 **Licença:** ainda não foi definida nem adicionada ao repositório. A disponibilidade pública do código não significa que ele tenha sido publicado sob uma licença open source.
 
