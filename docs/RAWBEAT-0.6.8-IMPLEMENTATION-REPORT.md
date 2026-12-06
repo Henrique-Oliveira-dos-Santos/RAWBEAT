@@ -30,6 +30,7 @@
 ## Validação
 - Foram adicionados testes unitários para distribuição e variação do Smart Shuffle.
 - O smoke test isolado compilado com `kotlinc` passou.
-- A compilação Gradle completa não foi executada: o pacote não inclui Gradle Wrapper e o ambiente não tinha Gradle instalado.
-- Bluetooth precisa de validação em aparelho físico e com dispositivo Bluetooth real.
+- O APK 0.6.8 fornecido pelo desenvolvedor foi publicado na release `v0.6.8`; o desenvolvedor informou que instalou e testou o aplicativo em aparelho físico.
+- A compilação Gradle completa não foi executada nesta revisão: o pacote não inclui Gradle Wrapper e o ambiente não tinha Gradle instalado. O APK publicado não foi recompilado nesta revisão.
+- A validação específica dos controles Bluetooth com um periférico real não foi confirmada de forma independente nesta revisão.
 - Portanto, este relatório não declara que o APK foi compilado neste ambiente. O teste físico reportado pelo desenvolvedor não substitui a validação independente de build Gradle nem o teste específico com periférico Bluetooth.
