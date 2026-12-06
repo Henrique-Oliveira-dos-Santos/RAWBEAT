@@ -166,6 +166,17 @@ O RAWBEAT continua em desenvolvimento. A versão atual publicada é **0.6.8**. O
 
 **Licença:** ainda não foi definida nem adicionada ao repositório. A disponibilidade pública do código não significa que ele tenha sido publicado sob uma licença open source.
 
+## Todas as versões disponíveis para baixar
+
+Aqui você encontra as versões publicadas do RAWBEAT. Cada versão mantém seus próprios arquivos; escolha a que deseja instalar ou consultar.
+
+| Versão | Aplicativo (APK) | Código-fonte |
+|---|---|---|
+| **0.6.8 — Atual** | [Baixar RAWBEAT 0.6.8.apk](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.8/RAWBEAT.apk) | [Baixar código-fonte 0.6.8 (ZIP)](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.8/RAWBEAT-Android-0.6.8-SOURCE.zip) |
+| **0.6.7** | [Baixar RAWBEAT 0.6.7.apk](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/download/v0.6.7/RAWBEAT.apk) | [Baixar código-fonte 0.6.7 (ZIP)](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/archive/refs/tags/v0.6.7.zip) |
+
+[Ver todas as publicações e versões na página de Releases](https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases).
+
 ## Ajude o RAWBEAT a chegar a mais pessoas
 
 Gostou da proposta?
